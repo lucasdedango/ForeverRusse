@@ -35,6 +35,8 @@ Les tests client ci-dessus ne sont pas déclarés réussis dans cette version.
 
 ## Version de test distribuée en ZIP
 
-Extraire `dist/ForeverRusse-sauvegarde.zip` dans un dossier temporaire. Depuis ce dossier, lancer les vérifications de syntaxe Lua 5.1 puis `lua5.1 /chemin/du/dépôt/tests/preview.lua`. Le test charge le TOC de l’archive et vérifie la restauration, le registre du personnage, la réimportation RVL1 et la priorité du parchemin.
+Extraire `dist/ForeverRusse-labo-lecture.zip` dans un dossier temporaire. Depuis ce dossier, lancer les vérifications de syntaxe Lua 5.1 puis `lua5.1 /chemin/du/dépôt/tests/preview.lua` et `lua5.1 /chemin/du/dépôt/tests/reading-lab.lua`. Ces tests chargent le TOC du ZIP et vérifient la restauration, RVL1, le parchemin, les quatre leçons, leur progression commune et les réglages du défi. La navigation est exercée avec des frames simulées.
+
+Dans WoW, ouvrir l’onglet **Labo de lecture** et vérifier la navigation, la lisibilité du cyrillique, l’accent aigu et l’API. Terminer une série puis rendre une quête et vérifier le défi à 3/2/2. Refaire le test avec Lecture seule puis les trois modules à zéro. Réactiver un module pour vérifier que le crédit de quête est toujours disponible, puis faire `/reload` pour contrôler les réglages et la progression.
 
 Dans WoW, vérifier **Options → Sauvegarde** hors combat. Copier un export dans un fichier, changer un réglage, coller le code, confirmer la restauration et vérifier le réglage après le rechargement. Vérifier également qu’un code tronqué laisse les données en place, et que la comparaison et les détails du parchemin conservent les repères affichés.

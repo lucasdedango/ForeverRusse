@@ -1,5 +1,11 @@
 # Changelog
 
+## Version de test — Labo de lecture
+
+- Onglet intégré à la fenêtre et quatre leçons progressives avec 49 exemples, corrections raisonnées et suivi des notions à revoir.
+- Le défi de quête propose par défaut deux questions de lecture en plus du vocabulaire et de l’alphabet. Les trois nombres se règlent de 0 à 10 dans Options.
+- La sauvegarde inclut les réglages du défi et la progression du Labo.
+
 ## Version de test — sauvegarde
 
 - Export local et restauration confirmée dans Options, avec registre des remises de quête restaurable pour le même personnage.

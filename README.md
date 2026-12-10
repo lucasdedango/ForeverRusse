@@ -4,7 +4,11 @@ Addon expérimental pour apprendre le russe en jouant à World of Warcraft: Fore
 
 ## Version de test
 
-Télécharger le [ZIP de la branche de test](https://raw.githubusercontent.com/lucasdedango/ForeverRusse/dist/cyrillic-tooltips/dist/ForeverRusse-sauvegarde.zip). L’archive contient la version avec Aventure, RVL1 et le parchemin de quête.
+Télécharger le [ZIP de la branche de test](https://raw.githubusercontent.com/lucasdedango/ForeverRusse/dist/cyrillic-tooltips/dist/ForeverRusse-labo-lecture.zip). L’archive contient Aventure, RVL1, le parchemin de quête, la sauvegarde et le Labo de lecture.
+
+Dans la fenêtre principale de ForeverRusse, ouvrir **Labo de lecture** pour suivre les quatre leçons sur les voyelles, l’accent tonique, la réduction de А et О et les consonnes dures et douces. Chaque série comporte quatre questions avec des corrections expliquées. Deux réponses justes de suite pour chacune des deux notions d’une leçon débloquent la suivante. Les exercices du Labo et du défi de quête partagent cette progression.
+
+Dans **Options → Défi de quête**, régler séparément le nombre de questions de **Vocabulaire**, d’**Alphabet** et de **Lecture russe**. Les valeurs initiales sont 3, 2 et 2, et chaque module accepte de 0 à 10 questions. Avec trois zéros, les crédits de quête s’accumulent jusqu’à la réactivation d’un module. Les nouveaux réglages s’appliquent au prochain défi.
 
 Dans **Options → Sauvegarde → Exporter**, copier le code sélectionné avec Ctrl+C dans un fichier texte local. Pour le restaurer, choisir **Coller un code**, coller avec Ctrl+V, puis cliquer sur **Restaurer → Confirmer**. La restauration remplace les réglages et la progression du compte et recharge l’interface. Cocher **Même personnage** uniquement pour restaurer aussi son registre de remises de quête. Les deux fichiers SavedVariables habituels restent gérés par WoW.
 

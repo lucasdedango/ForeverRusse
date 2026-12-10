@@ -12,6 +12,8 @@
 - Séparer les cartes directionnelles RU→FR / FR→RU, ajouter FSRS/SM-2 si utile, révision à la demande, suspendre/supprimer/éditer les cartes, import/export local compatible Anki.
 - Bouton de copie des phrases sans envoi automatique, catégories et recherche améliorées.
 
+Le Labo de lecture de la version de test couvre les voyelles, l’accent, la réduction et la douceur des consonnes. Après validation en jeu du Sprint 1, un Sprint 2 pourrait poursuivre avec des groupes consonantiques et une lecture guidée de phrases courtes.
+
 ## P2 — immersion et narration
 - Préparer un palier intermédiaire de 25 à 40 mots. Compter les quêtes distinctes où chaque mot apparaît, vérifier le sens en contexte, l’accent tonique et les formes fléchies, puis ajouter les entrées avec des identifiants stables pour préserver la progression.
 - Panneau parallèle pour quête avec vrai alignement de phrases, mots cliquables et info de grammaire, données de quêtes structurées. Conserver français accessible et éviter les mélanges grammaticalement incohérents.
