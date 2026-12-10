@@ -1,5 +1,11 @@
 # Changelog
 
+## Version de test — sauvegarde
+
+- Export local et restauration confirmée dans Options, avec registre des remises de quête restaurable pour le même personnage.
+- Le parchemin donne la priorité aux mots de quête absents du carnet.
+- La réimportation RVL1 conserve la progression des entrées reconnues, y compris si leur traduction change.
+
 ## À venir
 
 - Translittération latine distincte des repères de prononciation de l’alphabet. « Хороший отдых » donne « khoroshiy otdykh ».

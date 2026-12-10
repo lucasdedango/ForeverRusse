@@ -13,6 +13,7 @@
 - Bouton de copie des phrases sans envoi automatique, catégories et recherche améliorées.
 
 ## P2 — immersion et narration
+- Préparer un palier intermédiaire de 25 à 40 mots. Compter les quêtes distinctes où chaque mot apparaît, vérifier le sens en contexte, l’accent tonique et les formes fléchies, puis ajouter les entrées avec des identifiants stables pour préserver la progression.
 - Panneau parallèle pour quête avec vrai alignement de phrases, mots cliquables et info de grammaire, données de quêtes structurées. Conserver français accessible et éviter les mélanges grammaticalement incohérents.
 - Glossaire de lemmes, accents et formes (étudier pymorphy3 hors jeu ; vérifier licences et qualité des données). Ne pas ajouter un modèle lourd au client.
 - Historique des contextes, monde bilingue, détails de sorts/objets selon les règles du fournisseur, éventuellement carte/objectif en overlay non protégé.

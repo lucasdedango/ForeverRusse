@@ -2,6 +2,14 @@
 
 Addon expérimental pour apprendre le russe en jouant à World of Warcraft: Forever avec un client français. Version **0.1.0**, interface `16001`. Le projet est indépendant de Blizzard. Aucun réseau, aucune action de gameplay automatisée, aucun compte externe nécessaire.
 
+## Version de test
+
+Télécharger le [ZIP de la branche de test](https://raw.githubusercontent.com/lucasdedango/ForeverRusse/dist/cyrillic-tooltips/dist/ForeverRusse-sauvegarde.zip). L’archive contient la version avec Aventure, RVL1 et le parchemin de quête.
+
+Dans **Options → Sauvegarde → Exporter**, copier le code sélectionné avec Ctrl+C dans un fichier texte local. Pour le restaurer, choisir **Coller un code**, coller avec Ctrl+V, puis cliquer sur **Restaurer → Confirmer**. La restauration remplace les réglages et la progression du compte et recharge l’interface. Cocher **Même personnage** uniquement pour restaurer aussi son registre de remises de quête. Les deux fichiers SavedVariables habituels restent gérés par WoW.
+
+Un import de liste **RVL1** met à jour la traduction, la phonétique et la catégorie d’une entrée existante en gardant sa progression. L’identification ignore la casse et les accents toniques et distingue `е` de `ё` ainsi que les formes fléchies.
+
 ## Installation rapide (Windows)
 
 1. Décompresser le ZIP projet. Copier **uniquement** le sous-dossier `ForeverRusse` contenant directement `ForeverRusse.toc`, `Core.lua`, `Data/` et `Modules/` dans `World of Warcraft/_forever_/Interface/AddOns/`. Si l'installation utilise un autre dossier (p. ex. ancien `_classic_beta_`), choisir celui réellement utilisé par Forever. Ne pas copier le dossier racine du projet entier dans AddOns.
